@@ -6,7 +6,6 @@ I enjoy turning ambitious ideas into practical, well-designed products and learn
 
 ## Currently
 
-- Software Development Engineering Intern at Airix
 - Director of External Affairs at Concordia's Software Engineering and Computer Science Society
 - Building full-stack products, distributed systems, and AI-powered applications
 - Exploring the intersection of software, finance, security, and intelligent systems
